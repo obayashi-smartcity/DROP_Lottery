@@ -152,6 +152,7 @@
     $('#redeemedBox').hidden = !redeemed;
     if (redeemed) {
       $('#redeemedText').textContent = res.redeemedAt ? `${L.fmtDate(res.redeemedAt)} に引き換えました` : '';
+      $('#redeemedId').textContent = `ID:${userId.slice(-6)}`; // 不正抑制（v1.0.6）。LP で受け取った account_id の末尾6桁
       stopPoll();
     } else {
       startPoll();
