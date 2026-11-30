@@ -877,3 +877,11 @@ a.btn { text-decoration: none; }
   background: rgba(255, 255, 255, .45);
   border-color: rgba(255, 255, 255, .8);
 }
+
+/* =====================================================================
+   v1.0.4：アンケートの冒頭の案内（見出し「参加者アンケート」の下。左寄せ。文字色は今のまま）
+   ===================================================================== */
+.survey-intro { margin: 8px 0 0; font-size: 14px; line-height: 1.7; text-align: left; }
+@media (max-width: 430px) {
+  .survey-intro { margin-top: 6px; font-size: 13px; line-height: 1.6; }
+}

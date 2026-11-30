@@ -70,7 +70,7 @@
     $('#sumPoints').textContent = points.toLocaleString('ja-JP');
     $('#tierLead').innerHTML = active
       ? '獲得数に応じた抽選ボタンが有効になります'
-      : 'スタンプが足りないため、<br>今回は抽選に参加できません。';
+      : 'スタンプが足りないため、<br>抽選に参加できません。';
 
     const list = $('#tierList');
     list.textContent = '';
